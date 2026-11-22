@@ -1,26 +1,38 @@
 {
-    "qb": {
-        "storageunit": {
-            "version": "1.0.0",
-            "releaseDate": "2026-11-12",
-            "critical": false,
-            "changelog": []
-        }
-    },
-    "qbox": {
-        "storageunit": {
-            "version": "1.0.0",
-            "releaseDate": "2026-11-12",
-            "critical": false,
-            "changelog": []
-        }
-    },
-    "esx": {
-        "storageunit": {
-            "version": "1.0.0",
-            "releaseDate": "2026-11-12",
-            "critical": false,
-            "changelog": []
-        }
+  "qb": {
+    "storageunit": {
+      "version": "1.0.1",
+      "releaseDate": "2026-11-22",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config."
+      ],
+      "removed": []
     }
+  },
+  "qbox": {
+    "storageunit": {
+      "version": "1.0.1",
+      "releaseDate": "2026-11-22",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config."
+      ],
+      "removed": []
+    }
+  },
+  "esx": {
+    "storageunit": {
+      "version": "1.0.1",
+      "releaseDate": "2026-11-22",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config."
+      ],
+      "removed": []
+    }
+  }
 }
