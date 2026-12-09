@@ -6,8 +6,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config."
+        { "text": "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config." }
       ],
+      "missingFeatures": [],
       "removed": []
     }
   },
@@ -18,8 +19,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config."
+        { "text": "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config." }
       ],
+      "missingFeatures": [],
       "removed": []
     }
   },
@@ -30,8 +32,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config."
+        { "text": "The office kiosk, unit kiosks and all in-game panels now switch to the language set in the config." }
       ],
+      "missingFeatures": [],
       "removed": []
     }
   }
